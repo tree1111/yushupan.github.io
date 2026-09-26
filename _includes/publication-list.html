@@ -1,0 +1,8 @@
+{% for paper in site.data.publications %}
+<section class="publication-entry" id="{{ paper.id }}">
+  <h3>[{{ paper.id }}] {% if paper.paper %}<a href="{{ paper.paper }}">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</h3>
+  <p>{{ paper.authors }}<br>
+  <strong>{{ paper.venue }}</strong>, {{ paper.year }}{% if paper.paper %} · <a href="{{ paper.paper }}">Paper</a>{% endif %}{% if paper.code %} · <a href="{{ paper.code }}">Code</a>{% endif %}</p>
+</section>
+{% endfor %}
+<p><small><em>*Contributed equally.</em></small></p>

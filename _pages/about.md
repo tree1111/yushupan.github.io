@@ -2,62 +2,27 @@
 permalink: /
 title: "Welcome!"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-<br>
-I am a fifth-year PhD student advised by [Prof. Elias Bareinboim](https://causalai.net/) in the [Computer Science department at Columbia University](https://www.cs.columbia.edu/). My research interests lie broadly in Vision-Language Models and Causal Inference. I develop methods that integrate causal reasoning to enhance the controllability, reasoning capabilities, efficiency, and interpretability of generative models.
+I am a PhD student advised by [Prof. Elias Bareinboim](https://causalai.net/) in the [Computer Science department at Columbia University](https://www.cs.columbia.edu/), and a Research Scientist Intern at **Apple Inc.**, working on egocentric video understanding.
 
-Prior to my PhD, I completed my master's studies at Caltech, and was fortunate to work with [Prof. Yisong Yue](http://www.yisongyue.com/) on data-driven optimization. In my undergrad, I worked with [Prof. Yuantao Gu](https://scholar.google.com/citations?user=FL61g6wAAAAJ&hl=en) on compressive sensing and hyperspectral image clustering at Tsinghua University.
+{% include research-interest.html %}
 
-You can find my CV here: [Yushu Pan's Curriculum Vitae](files/YushuPan_CV.pdf).
-<!--In my undergrad, I studied Electrical Engineering at [Beijing Institute of Technology](https://english.bit.edu.cn/), double-majoring in Economics at [Peking University](https://english.pku.edu.cn/).-->
+Prior to my PhD, I completed my master's studies at Caltech, where I worked with [Prof. Yisong Yue](http://www.yisongyue.com/) on data-driven optimization. As an undergraduate, I worked with [Prof. Yuantao Gu](https://scholar.google.com/citations?user=FL61g6wAAAAJ&hl=en) on compressive sensing and hyperspectral image clustering at Tsinghua University.
 
+[Download my CV (PDF)]({{ '/files/YushuPan_CV.pdf' | relative_url }}) · [View full CV]({{ '/cv/' | relative_url }})
 
+## Industry Experience
 
-<br>
-  
-Publication
-======
-### \[[Paper](https://causalai.net/r137.pdf)\] Counterfactual Image Editing with Disentangled Causal Latent Space <br>
- **Yushu Pan**, Elias Bareinboim <br>
-In 39th Conference on Neural Information Processing Systems (**NeurIPS**), 2025
+{% include cv-entries.html entries=site.data.cv.experience %}
 
-### \[[Paper](https://causalai.net/r127.pdf)\] From Black-box to Causal-box: Towards Building More Interpretable Models <br>
-Inwoo Hwang, **Yushu Pan**, Elias Bareinboim <br>
-In 39th Conference on Neural Information Processing Systems (**NeurIPS**), 2025
+## Selected Research Projects
 
-### \[[Paper](https://causalai.net/r110.pdf)\] Disentangled Representation Learning in Non-Markovian Causal Systems <br>
-**Yushu Pan <sup>\*</sup>**, Adam Li <sup>\*</sup>, Elias Bareinboim <br>
-In 38th Conference on Neural Information Processing Systems (**NeurIPS**), 2024
+{% include cv-entries.html entries=site.data.cv.projects %}
 
-*<sup>\*</sup> Indicates equal contribution.*
+## Publications
 
-### \[[Paper](https://causalai.net/r103.pdf)\] Counterfactual Image Editing <br>
-**Yushu Pan**, Elias Bareinboim <br>
-In Proceedings of the 41st International Conference on Machine Learning (**ICML**), 2024
-
-### \[[Paper](https://causalai.net/r87.pdf), [Code](https://github.com/CausalAILab/NCMCounterfactuals)\] Neural Causal Models for Counterfactual Identification and Estimation <br>
-Kevin Xia, **Yushu Pan**, Elias Bareinboim <br>
-In Proceedings of the 11th International Conference on Learning Representations (**ICLR**), 2023
-
-### \[[Paper](https://ieeexplore.ieee.org/abstract/document/8683309), [Code](https://github.com/tree1111/SPAHSIC_ICASSP2019)\] An efficient algorithm for hyperspectral image clustering <br>
-**Yushu Pan**, Yuchen Jiao, Tiejian Li, Yuantao Gu <br>
-In IEEE International Conference on Acoustics, Speech and Signal Processing (**ICASSP**), 2019
-
-
-<br>
-
-Teaching
-======
-### Teaching assistant at Columbia:
-
-COMS 4775: Causal Inference I (Fall 2024)<br>
-COMS 4775: Causal Inference I (Fall 2023, Head TA)<br>
-COMS 4995: Causal Inference II (Spring 2023, Head TA)<br>
-
-### Teaching assistant at Caltech:
-
-ACM/EE/IDS 116: Introduction to Probability Models (Fall 2020)
+{% include publication-list.html %}

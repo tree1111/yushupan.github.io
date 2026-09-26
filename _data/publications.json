@@ -1,0 +1,92 @@
+[
+  {
+    "id": "C1",
+    "title": "Counterfactual Image Editing with Disentangled Causal Latent Space",
+    "authors": "<strong>Yushu Pan</strong>, Elias Bareinboim",
+    "venue": "NeurIPS",
+    "year": 2025,
+    "paper": "https://causalai.net/r137.pdf",
+    "code": null
+  },
+  {
+    "id": "C2",
+    "title": "From Black-box to Causal-box: Towards Building More Interpretable Models",
+    "authors": "Inwoo Hwang, <strong>Yushu Pan</strong>, Elias Bareinboim",
+    "venue": "NeurIPS",
+    "year": 2025,
+    "paper": "https://causalai.net/r127.pdf",
+    "code": null
+  },
+  {
+    "id": "C3",
+    "title": "Neural Causal Models Under Markov Equivalence",
+    "authors": "<strong>Yushu Pan</strong><sup>*</sup>, Adiba Ejaz<sup>*</sup>, Hongshuo Yang<sup>*</sup>, Elias Bareinboim",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "paper": "https://causalai.net/r154.pdf",
+    "code": null
+  },
+  {
+    "id": "C4",
+    "title": "A Characterization of Latent Variable Causal Models Consistent with Observational Data",
+    "authors": "<strong>Yushu Pan</strong><sup>*</sup>, Hongshuo Yang<sup>*</sup>, Adiba Ejaz<sup>*</sup>, Elias Bareinboim",
+    "venue": "NeurIPS",
+    "year": 2026,
+    "paper": "https://causalai.net/r153.pdf",
+    "code": null
+  },
+  {
+    "id": "C5",
+    "title": "CaLM: Causal Language Models for Counterfactual Simulations",
+    "authors": "Shreyas Havaldar, Kasra Jalaldoust, <strong>Yushu Pan</strong>, Elias Bareinboim",
+    "venue": "Under review",
+    "year": 2026,
+    "paper": null,
+    "code": null
+  },
+  {
+    "id": "C6",
+    "title": "CoBe: Counterfactual Benchmark for Text Editing",
+    "authors": "Arvind Raghavan<sup>*</sup>, Inwoo Hwang<sup>*</sup>, Shreyas Havaldar<sup>*</sup>, Kai-Zhan Lee, Aurghya Maiti, <strong>Yushu Pan</strong>, Jeffrey Wu, Mingxuan Li, Elias Bareinboim",
+    "venue": "Under review",
+    "year": 2026,
+    "paper": "https://causalai.net/r150.pdf",
+    "code": null
+  },
+  {
+    "id": "C7",
+    "title": "Disentangled Representation Learning in Non-Markovian Causal Systems",
+    "authors": "<strong>Yushu Pan</strong><sup>*</sup>, Adam Li<sup>*</sup>, Elias Bareinboim",
+    "venue": "NeurIPS",
+    "year": 2024,
+    "paper": "https://causalai.net/r110.pdf",
+    "code": null
+  },
+  {
+    "id": "C8",
+    "title": "Counterfactual Image Editing",
+    "authors": "<strong>Yushu Pan</strong>, Elias Bareinboim",
+    "venue": "ICML",
+    "year": 2024,
+    "paper": "https://causalai.net/r103.pdf",
+    "code": null
+  },
+  {
+    "id": "C9",
+    "title": "Neural Causal Models for Counterfactual Identification and Estimation",
+    "authors": "Kevin Xia, <strong>Yushu Pan</strong>, Elias Bareinboim",
+    "venue": "ICLR",
+    "year": 2023,
+    "paper": "https://causalai.net/r87.pdf",
+    "code": "https://github.com/CausalAILab/NCMCounterfactuals"
+  },
+  {
+    "id": "C10",
+    "title": "An efficient algorithm for hyperspectral image clustering",
+    "authors": "<strong>Yushu Pan</strong>, Yuchen Jiao, Tiejian Li, Yuantao Gu",
+    "venue": "ICASSP",
+    "year": 2019,
+    "paper": "https://ieeexplore.ieee.org/document/8683309",
+    "code": "https://github.com/tree1111/SPAHSIC_ICASSP2019"
+  }
+]

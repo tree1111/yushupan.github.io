@@ -1,0 +1,9 @@
+{% for entry in include.entries %}
+<section class="cv-entry">
+  <h3>{{ entry.title }}{% if entry.publications %} <small>{% for id in entry.publications %}<a href="{{ '/publications/' | relative_url }}#{{ id }}">[{{ id }}]</a>{% unless forloop.last %} {% endunless %}{% endfor %}</small>{% endif %}</h3>
+  <p><em>{{ entry.subtitle }}</em>{% if entry.dates %}<br>{{ entry.dates }}{% endif %}</p>
+  <ul>
+    {% for bullet in entry.bullets %}<li>{{ bullet | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}
+  </ul>
+</section>
+{% endfor %}

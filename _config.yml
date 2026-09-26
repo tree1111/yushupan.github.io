@@ -11,9 +11,9 @@ locale                   : "en-US"
 title                    : "Yushu Pan"
 title_separator          : "-"
 name                     : &name "Yushu Pan"
-description              : &description "personal description"
-url                      : https://tree1111.github.io/yushupan.github.io/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
+description              : &description "Yushu Pan — multimodal large language models, causal inference, counterfactual simulation, and video understanding."
+url                      : https://tree1111.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+baseurl                  : "/yushupan.github.io" # the subpath of your site, e.g. "/blog"
 repository               : "tree1111/yushupan.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
@@ -115,6 +115,25 @@ include:
   - _pages
   - files
 exclude:
+  # Unused AcademicPages sample content (preserved in the repository).
+  - _publications
+  - _teaching
+  - _talks
+  - _portfolio
+  - _posts
+  - _pages/markdown.md
+  - _pages/page-archive.html
+  - _pages/talkmap.html
+  - _pages/year-archive.html
+  - _pages/tag-archive.html
+  - _pages/category-archive.html
+  - _pages/terms.md
+  - _pages/non-menu-page.md
+  - _pages/teaching.html
+  - _pages/talks.html
+  - _pages/archive-layout-with-content.md
+  - _pages/collection-archive.html
+  - _pages/portfolio.html
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -256,6 +275,7 @@ timezone: Etc/UTC # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 # Plugins
 plugins:
+  - jekyll-redirect-from
   - jekyll-feed
   - jekyll-gist
   - jekyll-paginate
@@ -264,6 +284,7 @@ plugins:
 
 # Mimic GitHub Pages with --safe
 whitelist:
+  - jekyll-redirect-from
   - jekyll-feed
   - jekyll-gist
   - jekyll-paginate

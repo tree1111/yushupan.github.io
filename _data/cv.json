@@ -1,0 +1,148 @@
+{
+  "education": [
+    {
+      "title": "Columbia University",
+      "subtitle": "PhD in Computer Science",
+      "dates": "Sep 2021 – Present",
+      "bullets": [
+        "GPA: 4.0/4.0 · Advisor: Prof. Elias Bareinboim"
+      ],
+      "publications": null
+    },
+    {
+      "title": "California Institute of Technology",
+      "subtitle": "MS in Electrical Engineering",
+      "dates": "Sep 2019 – Jun 2021",
+      "bullets": [
+        "GPA: 4.2/4.3 · Advisor: Prof. Yisong Yue"
+      ],
+      "publications": null
+    },
+    {
+      "title": "Beijing Institute of Technology",
+      "subtitle": "BS in Electrical Engineering",
+      "dates": "Sep 2015 – Jun 2019",
+      "bullets": [
+        "GPA: 93/100 · Rank: 1/425 · Advisor: Prof. Yuantao Gu"
+      ],
+      "publications": null
+    },
+    {
+      "title": "Peking University",
+      "subtitle": "Bachelor of Economics",
+      "dates": "Sep 2017 – Jun 2019",
+      "bullets": [
+        "GPA: 3.7/4.0"
+      ],
+      "publications": null
+    }
+  ],
+  "experience": [
+    {
+      "title": "Egocentric Video Understanding",
+      "subtitle": "Research Scientist Intern · Apple Inc.",
+      "dates": "May 2026 – Present",
+      "bullets": [
+        "Designing and building **VoxMem**, an **efficient, spatially grounded 4D memory** framework for egocentric video understanding that compresses visual observations across **3D space and time**.",
+        "Developed a **VLM post-training algorithm** with **4D positional embeddings** to improve **spatial reasoning**, raising **video spatial understanding benchmark performance from 62% to 80%**."
+      ],
+      "publications": null
+    },
+    {
+      "title": "Long-sequence Recommendation",
+      "subtitle": "Research Scientist Intern · Meta Platforms, Inc.",
+      "dates": "May 2025 – Aug 2025",
+      "bullets": [
+        "Led the research and development of **Long-Short Hierarchical Sequential Transduction Units (LS-HSTU)**, a transformer-like generative recommender for long user interaction histories.",
+        "Implemented LS-HSTU in **Triton** and applied it to internal Instagram Reels data, achieving a **47.1% improvement in QPS** while maintaining **comparable normalization entropy** to the production HSTU baseline."
+      ],
+      "publications": null
+    },
+    {
+      "title": "Pulmonary Nodules Detection in CT Images",
+      "subtitle": "Undergrad Intern · West China Hospital · Advisor: Prof. Yi Zhang",
+      "dates": "Dec 2017 – Mar 2018",
+      "bullets": [
+        "Implemented and optimized 3D convolutional neural networks and 3D region-proposal U-nets in PyTorch, leading to **2× improved lung nodule detection** on West China Hospital’s CT scans."
+      ],
+      "publications": null
+    }
+  ],
+  "projects": [
+    {
+      "title": "Image Editing with Multi-Modal Large Models",
+      "subtitle": "Advisor: Prof. Elias Bareinboim, Columbia University",
+      "dates": "Mar 2023 – Present",
+      "bullets": [
+        "Designing an **agentic image-editing harness** integrating **counterfactual reasoning and iterative image review and repair** to refine editing plans and generated images.",
+        "Developed **CLS-Edit**, a **post-training** algorithm for counterfactual image editing with **text-to-image diffusion** models. Modeled the effects of target edits on other visual features, mitigating pretrained model biases and improving **reasoning and debiasing** over existing baselines.",
+        "Proposed the **Augmented Neural Causal Model (ANCM)**, a **diffusion- and VAE-based** framework for efficient counterfactual reasoning in image editing, achieving high-fidelity generation and semantically counterfactual inference."
+      ],
+      "publications": [
+        "C1",
+        "C8"
+      ]
+    },
+    {
+      "title": "Counterfactual Simulation",
+      "subtitle": "Advisor: Prof. Elias Bareinboim, Columbia University",
+      "dates": "Sep 2022 – Present",
+      "bullets": [
+        "Developed **CaLM (Causal Language Models)** with **graph-constrained attention** to address **unobserved confounding** in counterfactual simulation, evaluated across **autonomous driving, sepsis treatment, buyer–seller negotiation, and multi-agent games (poker and chess)**.",
+        "Developed **Neural Causal Models (NCMs)** for counterfactual identification and estimation, using GAN-based architectures to estimate causal queries from data.",
+        "Developed **CPDAG-NCMs** and **PAG-constrained NCMs** to simulate interventions and bound causal and counterfactual queries under **graph uncertainty and latent confounding**."
+      ],
+      "publications": [
+        "C3",
+        "C4",
+        "C5",
+        "C9"
+      ]
+    },
+    {
+      "title": "LLM/VLM Benchmarking",
+      "subtitle": "Advisor: Prof. Elias Bareinboim, Columbia University",
+      "dates": null,
+      "bullets": [
+        "Co-developed **CoBe**, a **2,377-question benchmark** evaluating LLMs’ **causal reasoning in counterfactual text editing** across science, human behavior, and common-sense scenarios.",
+        "Leading development of a **counterfactual image-editing benchmark** to evaluate **VLMs’ causal reasoning** (ongoing)."
+      ],
+      "publications": [
+        "C6"
+      ]
+    },
+    {
+      "title": "Causal Disentangled Representation Learning",
+      "subtitle": "Advisor: Prof. Elias Bareinboim, Columbia University",
+      "dates": "Oct 2023 – Present",
+      "bullets": [
+        "Proposed **CRID**, a graphical criterion and algorithm to determine whether learned representations are **causally disentangled** for downstream tasks, including **LLM steering**."
+      ],
+      "publications": [
+        "C7"
+      ]
+    },
+    {
+      "title": "Subspace Methods and Hyperspectral Image Clustering",
+      "subtitle": "Advisor: Prof. Yuantao Gu, Tsinghua University",
+      "dates": "Mar 2018 – Jun 2019",
+      "bullets": [
+        "Developed superpixel-based **spectral clustering** for hyperspectral images, improving accuracy and efficiency over baselines on medical and satellite imagery."
+      ],
+      "publications": [
+        "C10"
+      ]
+    }
+  ],
+  "awards": [
+    "**Greenwoods Fellowship**, Columbia University — Oct 2021",
+    "**Xu Te Li Scholarship** (top 0.1%), Beijing Institute of Technology — May 2019",
+    "**National Scholarship**, Chinese Ministry of Education — Dec 2017",
+    "**Grand Prize, Excellence 9 Mathematical Competition**, Excellence League — Oct 2016"
+  ],
+  "skills": {
+    "Programming languages": "Python, C, Verilog, VHDL, Matlab",
+    "Packages and tools": "Triton, PyTorch, NumPy, Pandas, SQL, Lightning, Git",
+    "Machine learning": "Causal inference, Multimodal Large Language Models (MLLMs), video understanding, spatial reasoning, diffusion models, transformers, multimodal generation, generative recommenders"
+  }
+}
