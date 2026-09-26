@@ -21,13 +21,13 @@ redirect_from:
 
 {% include cv-entries.html entries=site.data.cv.experience %}
 
-## Selected Research Projects
-
-{% include cv-entries.html entries=site.data.cv.projects %}
-
 ## Publications
 
 {% include publication-list.html %}
+
+## Selected Research Projects
+
+{% include cv-entries.html entries=site.data.cv.projects %}
 
 ## Honors and Awards
 

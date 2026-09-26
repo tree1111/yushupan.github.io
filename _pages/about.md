@@ -19,10 +19,10 @@ Prior to my PhD, I completed my master's studies at Caltech, where I worked with
 
 {% include cv-entries.html entries=site.data.cv.experience %}
 
-## Selected Research Projects
-
-{% include cv-entries.html entries=site.data.cv.projects %}
-
 ## Publications
 
 {% include publication-list.html %}
+
+## Selected Research Projects
+
+{% include cv-entries.html entries=site.data.cv.projects %}

@@ -57,15 +57,6 @@
         "Implemented LS-HSTU in **Triton** and applied it to internal Instagram Reels data, achieving a **47.1% improvement in QPS** while maintaining **comparable normalization entropy** to the production HSTU baseline."
       ],
       "publications": null
-    },
-    {
-      "title": "Pulmonary Nodules Detection in CT Images",
-      "subtitle": "Undergrad Intern · West China Hospital · Advisor: Prof. Yi Zhang",
-      "dates": "Dec 2017 – Mar 2018",
-      "bullets": [
-        "Implemented and optimized 3D convolutional neural networks and 3D region-proposal U-nets in PyTorch, leading to **2× improved lung nodule detection** on West China Hospital’s CT scans."
-      ],
-      "publications": null
     }
   ],
   "projects": [
