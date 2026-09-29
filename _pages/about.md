@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD student advised by [Prof. Elias Bareinboim](https://causalai.net/) in the [Computer Science department at Columbia University](https://www.cs.columbia.edu/), and a Research Scientist Intern at **Apple Inc.**, working on egocentric video understanding.
+I am a PhD student advised by [Prof. Elias Bareinboim](https://causalai.net/) in the [Computer Science department at Columbia University](https://www.cs.columbia.edu/). I was a Research Scientist Intern at **Apple Inc.** from May to August 2026, working on egocentric video understanding.
 
 {% include research-interest.html %}
 

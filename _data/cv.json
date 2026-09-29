@@ -35,13 +35,20 @@
         "GPA: 3.7/4.0"
       ],
       "publications": null
+    },
+    {
+      "title": "Chengdu No. 7 High School",
+      "subtitle": null,
+      "dates": "Sep 2012 – Jun 2015",
+      "bullets": [],
+      "publications": null
     }
   ],
   "experience": [
     {
       "title": "Egocentric Video Understanding",
       "subtitle": "Research Scientist Intern · Apple Inc.",
-      "dates": "May 2026 – Present",
+      "dates": "May 2026 – Aug 2026",
       "bullets": [
         "Designing and building **VoxMem**, an **efficient, spatially grounded 4D memory** framework for egocentric video understanding that compresses visual observations across **3D space and time**.",
         "Developed a **VLM post-training algorithm** with **4D positional embeddings** to improve **spatial reasoning**, raising **video spatial understanding benchmark performance from 62% to 80%**."
