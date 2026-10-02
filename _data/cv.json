@@ -48,7 +48,7 @@
     {
       "title": "Egocentric Video Understanding",
       "subtitle": "Research Scientist Intern · Apple Inc.",
-      "dates": "May 18, 2026 – Aug 28, 2026",
+      "dates": "May 2026 – Aug 2026",
       "bullets": [
         "Designing and building **VoxMem**, an **efficient, spatially grounded 4D memory** framework for egocentric video understanding that compresses visual observations across **3D space and time**.",
         "Developed a **VLM post-training algorithm** with **4D positional embeddings** to improve **spatial reasoning**, raising **video spatial understanding benchmark performance from 62% to 80%**."
