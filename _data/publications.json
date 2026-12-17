@@ -37,21 +37,22 @@
   },
   {
     "id": "C5",
-    "title": "CaLM: Causal Language Models for Counterfactual Simulations",
+    "title": "CaLM: Causal Language Modeling for Counterfactual World Simulations",
     "authors": "Shreyas Havaldar, Kasra Jalaldoust, <strong>Yushu Pan</strong>, Elias Bareinboim",
-    "venue": "Under review",
-    "year": 2026,
-    "paper": null,
+    "venue": "ICLR",
+    "year": 2027,
+    "paper": "https://openreview.net/forum?id=toxdB8RIm7",
     "code": null
   },
   {
     "id": "C6",
-    "title": "CoBe: Counterfactual Benchmark for Text Editing",
+    "title": "CoBe: A Benchmark for Conversational Counterfactual Text Editing",
     "authors": "Arvind Raghavan<sup>*</sup>, Inwoo Hwang<sup>*</sup>, Shreyas Havaldar<sup>*</sup>, Kai-Zhan Lee, Aurghya Maiti, <strong>Yushu Pan</strong>, Jeffrey Wu, Mingxuan Li, Elias Bareinboim",
-    "venue": "Under review",
+    "venue": "NeurIPS Workshops (AI4GOOD, TAE)",
     "year": 2026,
     "paper": "https://causalai.net/r150.pdf",
-    "code": null
+    "code": null,
+    "project": "https://cobe-bench.com/"
   },
   {
     "id": "C7",
